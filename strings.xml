@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Volume</string>
+    <string name="app_tagline">Âm lượng kính lỏng kiểu iOS 27</string>
+
+    <!-- System service descriptions -->
+    <string name="accessibility_service_label">Liquid Volume — Phím âm lượng</string>
+    <string name="accessibility_service_description">Lắng nghe phím tăng và giảm âm lượng vật lý để hiển thị thanh âm lượng kính lỏng iOS 27, hiệu ứng vết lõm viền đen, nhấn đúp thu gọn và nhấn giữ mở rộng.</string>
+    <string name="notification_listener_label">Liquid Volume — Ngữ cảnh âm thanh</string>
+
+    <!-- Navigation tabs -->
+    <string name="tab_overview">Tổng quan</string>
+    <string name="tab_customize">Tùy chỉnh</string>
+    <string name="tab_streams">Âm thanh</string>
+
+    <!-- Permissions -->
+    <string name="section_permissions">Quyền hệ thống</string>
+    <string name="perm_accessibility_title">Trợ năng</string>
+    <string name="perm_accessibility_desc">Bắt phím tăng/giảm âm lượng vật lý để kích hoạt HUD toàn hệ thống.</string>
+    <string name="perm_notification_title">Truy cập thông báo</string>
+    <string name="perm_notification_desc">Đồng bộ trạng thái phát nhạc và ngữ cảnh âm thanh thông báo.</string>
+    <string name="perm_overlay_title">Hiện trên ứng dụng khác</string>
+    <string name="perm_overlay_desc">Vẽ thanh kính lỏng và vết lõm nút đen nổi trên mọi ứng dụng.</string>
+    <string name="perm_dnd_title">Không làm phiền (DND)</string>
+    <string name="perm_dnd_desc">Cho phép nút Im lặng và Không làm phiền hoạt động trực tiếp trên thanh.</string>
+    <string name="status_enabled">Đã bật</string>
+    <string name="status_disabled">Chưa bật</string>
+    <string name="action_enable">Cấp quyền</string>
+    <string name="action_manage">Cài đặt</string>
+
+    <!-- Preview studio -->
+    <string name="section_preview">Xưởng xem trước trực tiếp</string>
+    <string name="preview_hint">Nhấn 1 lần: nảy nhẹ, chờ 3s rồi lướt thoát • Nhấn 2 lần: thu mỏng • Nhấn giữ: mở rộng</string>
+    <string name="btn_vol_up">Tăng +</string>
+    <string name="btn_vol_down">Giảm −</string>
+    <string name="btn_double_tap">Nhấn đúp</string>
+    <string name="btn_expand">Mở rộng</string>
+    <string name="btn_hide">Ẩn HUD</string>
+    <string name="btn_trigger_overlay">Thử Overlay</string>
+    <string name="mode_hidden">Đang ẩn</string>
+    <string name="mode_normal">Dạng chuẩn</string>
+    <string name="mode_slim">Thu mỏng</string>
+    <string name="mode_expanded">Mở rộng</string>
+    <string name="mode_exiting">Đang thoát…</string>
+
+    <!-- Audio streams (Call stream removed per user request) -->
+    <string name="stream_media">Media</string>
+    <string name="stream_ring">Chuông</string>
+    <string name="stream_alarm">Báo thức</string>
+    <string name="stream_notification">Thông báo</string>
+    <string name="section_streams_title">Điều khiển âm thanh</string>
+    <string name="section_streams_subtitle">Tùy chỉnh mức âm lượng và chế độ chuông theo thời gian thực.</string>
+    <string name="section_hardware_sim">Mô phỏng phím vật lý</string>
+
+    <!-- Sound mode quick actions -->
+    <string name="mode_silent">Im lặng</string>
+    <string name="mode_vibrate">Rung</string>
+    <string name="mode_dnd">Không làm phiền</string>
+    <string name="section_quick_modes">Chế độ nhanh trên thanh</string>
+    <string name="label_show_quick_modes">Hiện nút Không làm phiền &amp; Im lặng</string>
+    <string name="label_show_quick_modes_desc">Thêm 2 nút tròn tối giản bên dưới bảng âm lượng mở rộng.</string>
+
+    <!-- Settings / customization -->
+    <string name="section_position">Vị trí thanh dọc (khi cầm dọc)</string>
+    <string name="section_landscape">Thanh ngang (chỉ khi xoay ngang)</string>
+    <string name="landscape_hint">Tự động kích hoạt khi xoay ngang màn hình. Không ảnh hưởng cài đặt thanh dọc.</string>
+    <string name="label_landscape_top_offset">Khoảng cách viền trên</string>
+    <string name="action_preview_landscape">Xem thử ngang</string>
+    <string name="label_edge_side">Cạnh nút vật lý</string>
+    <string name="edge_left">Trái</string>
+    <string name="edge_right">Phải</string>
+    <string name="label_vertical_pos">Vị trí dọc thanh âm lượng</string>
+    <string name="section_bezel_calibration">Căn chỉnh nút nhún vật lý</string>
+    <string name="bezel_calibration_hint">Kéo để khớp chính xác vết nhún đen vào đúng phím Tăng / Giảm trên máy bạn.</string>
+    <string name="label_bezel_vertical_pos">Vị trí dọc nút nhún</string>
+    <string name="label_bezel_spacing">Khoảng cách phím Tăng / Giảm</string>
+    <string name="label_bezel_scale">Kích thước vết nhún</string>
+    <string name="action_test_bezel">Nhấn thử</string>
+    <string name="section_active_streams">Thanh âm lượng hiển thị</string>
+    <string name="active_streams_hint">Bật hoặc tắt các thanh bạn muốn hiện khi nhấn giữ mở rộng (tối thiểu 1 thanh).</string>
+    <string name="section_glass_fx">Hiệu ứng kính lỏng &amp; hoạt ảnh</string>
+    <string name="label_glass_opacity">Độ đậm kính tối mờ</string>
+    <string name="label_refraction_intensity">Cường độ phản xạ viền</string>
+    <string name="label_timeout_seconds">Thời gian chờ tự thoát</string>
+    <string name="label_bezel_press">Hiệu ứng nút vật lý đen nhún vào</string>
+    <string name="label_bezel_press_desc">Vết lõm đen phẳng mượt đẩy cả thanh âm lượng nảy nhẹ như iOS 18–27.</string>
+    <string name="label_double_tap_collapse">Nhấn 2 lần tự thu thanh mỏng</string>
+    <string name="label_double_tap_collapse_desc">Chuyển mượt sang dải mảnh khi bấm tăng/giảm liên tiếp 2 lần.</string>
+    <string name="label_haptics">Phản hồi rung xúc giác</string>
+    <string name="label_haptics_desc">Rung nhẹ khi chạm mốc, nhấn giữ mở rộng và đổi chế độ.</string>
+    <string name="label_service_active">Kích hoạt Overlay toàn hệ thống</string>
+    <string name="label_service_active_desc">Tự động hiện thanh kính lỏng khi bạn bấm phím cứng.</string>
+    <string name="label_reset_defaults">Khôi phục mặc định</string>
+    <string name="toast_reset_done">Đã khôi phục cấu hình mặc định</string>
+    <string name="toast_need_overlay">Hãy cấp quyền Hiện trên ứng dụng khác trước khi thử Overlay</string>
+    <string name="toast_need_dnd_policy">Hãy cấp quyền Không làm phiền để bật Im lặng / DND hệ thống</string>
+    <string name="toast_keep_one_stream">Cần giữ lại ít nhất 1 thanh âm lượng</string>
+    <string name="now_playing_idle">Chưa có âm thanh đa phương tiện</string>
+    <string name="now_playing_active">Đang phát âm thanh</string>
+    <string name="cd_volume_hud">Thanh âm lượng kính lỏng</string>
+    <string name="cd_bezel_notch">Hiệu ứng nút âm lượng vật lý</string>
+    <string name="cd_preview_backdrop">Nền kính lỏng tối mờ</string>
+</resources>

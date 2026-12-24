@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Volume",
+  "description": "Thanh âm lượng kính lỏng iOS 27 với animation nút vật lý đen, nhấn đúp thu gọn, nhấn giữ mở rộng 5 thanh trượt và tự thoát sau 3 giây.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
